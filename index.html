@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DENTYTECH</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: serif;
+            background: #ccc9a2;
+            overflow-x: hidden;
+        }
+
+        /* NAVBAR */
+        nav {
+            background: #0d5b5b;
+            padding: 15px 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        /* LEFT SIDE MENU BUTTON */
+        .menu-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .menu-btn {
+            padding: 8px 18px;
+            border-radius: 20px;
+            border: 2px solid black;
+            background: white;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s ease-in-out;
+        }
+
+        .menu-btn:hover {
+            background: black;
+            color: white;
+        }
+
+        /* ROUND ICON */
+        .icon-btn {
+            width: 40px;
+            height: 40px;
+            border: 2px solid black;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            transition: 0.3s ease-in-out;
+        }
+
+        .icon-btn:hover {
+            background: black;
+        }
+
+        .icon-btn div {
+            width: 18px;
+            height: 2px;
+            background: black;
+            position: relative;
+        }
+
+        .icon-btn div::before,
+        .icon-btn div::after {
+            content: "";
+            width: 18px;
+            height: 2px;
+            background: black;
+            position: absolute;
+            left: 0;
+        }
+
+        .icon-btn div::before { top: -6px; }
+        .icon-btn div::after { top: 6px; }
+
+        /* NAVBAR NAME */
+        nav h1 {
+            margin: 0;
+            font-size: 38px;
+            color: black;
+            letter-spacing: 2px;
+            font-weight: bold;
+        }
+
+        /* RIGHT SIDE BUTTONS */
+        .btns button {
+            padding: 8px 20px;
+            border-radius: 20px;
+            border: 1px solid black;
+            background: white;
+            cursor: pointer;
+            margin-left: 10px;
+            font-weight: bold;
+            transition: 0.3s ease;
+        }
+
+        .btns button:hover {
+            background: black;
+            color: white;
+        }
+
+        /* HEADING */
+        .title {
+            font-size: 90px;
+            font-weight: 900;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .tag {
+            text-align: center;
+            margin-top: -40px;
+            font-style: italic;
+            font-size: 20px;
+        }
+
+        /* CARD STACK */
+        .center-area {
+            width: 100%;
+            height: 500px;
+            position: relative;
+            margin-top: -50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card-stack {
+            position: relative;
+            width: 350px;
+            height: 450px;
+        }
+
+        .card-stack img {
+            width: 100%;
+            height: 100%;
+            border-radius: 30px;
+            position: absolute;
+            top: 0;
+            left: 0;
+            object-fit: cover;
+            transition: 0.5s ease;
+        }
+
+        .card-stack img:nth-child(1) { transform: rotate(-25deg); top: 20px; }
+        .card-stack img:nth-child(2) { transform: rotate(-15deg); top: 10px; }
+        .card-stack img:nth-child(3) { transform: rotate(-5deg); }
+        .card-stack img:nth-child(4) { transform: rotate(5deg); }
+        .card-stack img:nth-child(5) { transform: rotate(15deg); top: 10px; }
+        .card-stack img:nth-child(6) { transform: rotate(0deg); z-index: 10; }
+
+        .card-stack:hover img {
+            transform: rotate(0deg) translateY(-10px);
+            opacity: 0.5;
+        }
+
+        .card-stack:hover img:last-child {
+            opacity: 1;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <!-- LEFT SIDE MENU -->
+        <div class="menu-container">
+            <button class="menu-btn">Menu</button>
+
+            <div class="icon-btn">
+                <div></div>
+            </div>
+        </div>
+
+        <h1>DENTYTECH</h1>
+
+        <!-- RIGHT BUTTONS -->
+        <div class="btns">
+            <button>Log In</button>
+            <button>Sign Up</button>
+        </div>
+    </nav>
+
+    <!-- HEADING -->
+    <h1 class="title">OUR ADVANTAGES</h1>
+    <p class="tag">Your Smile, Our Passion</p>
+
+    <!-- CARD STACK -->
+    <div class="center-area">
+        <div class="card-stack">
+            <img src="card 5.jpg">
+            <img src="card 1.jpg">
+            <img src="card 2.jpg">
+            <img src="card 3.jpg">
+            <img src="card 4.jpg">
+            <img src="hero image.jpg">
+        </div>
+    </div>
+
+</body>
+</html>
